@@ -391,7 +391,7 @@ export default function ShoeSubscriptionApp() {
       <Dialog open={showWelcome} onOpenChange={setShowWelcome}>
         <DialogContent className="sm:max-w-[420px] bg-black text-white border border-white/10">
           <DialogHeader>
-            <DialogTitle className="text-2xl font-extrabold">Welcome to ShoeDrop</DialogTitle>
+            <DialogTitle className="text-2xl font-extrabold">Welcome to ShoeScribe</DialogTitle>
             <DialogDescription className="text-white/70">Thanks for downloading. Unlock member perks with your first subscription.</DialogDescription>
           </DialogHeader>
           <div className="mt-2 space-y-3">
